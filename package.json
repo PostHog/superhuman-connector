@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "PostHog connector and agent for Superhuman",
-  "homepage": "https://posthog.com/docs/integrations/superhuman",
+  "homepage": "https://superhuman.com/store/connectors/posthog-82110",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PostHog/superhuman-connector.git"
