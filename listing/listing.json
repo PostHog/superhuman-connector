@@ -1,0 +1,33 @@
+{
+  "connector": {
+    "name": "PostHog",
+    "tagline": "Product analytics, session replay, feature flags, experiments, surveys and error tracking from PostHog",
+    "description": "Ask about your product in plain English and get answers from your [PostHog](https://posthog.com) data, with links to the source. Look up any user by email, find their recordings and errors, and check flags, experiments and surveys. In Docs, paste PostHog links to get live cards, sync flags, experiments and dashboards into tables, and pull numbers with SQL. Works with PostHog Cloud US and EU.",
+    "entrypoints": [
+      "go",
+      "docs"
+    ],
+    "supportEmail": "support@posthog.com",
+    "termsOfServiceUrl": "https://posthog.com/terms",
+    "privacyPolicyUrl": "https://posthog.com/privacy",
+    "icon": "listing/assets/icon.png",
+    "images": [
+      "listing/assets/hero-connector.png"
+    ]
+  },
+  "agent": {
+    "name": "PostHog Customer Context",
+    "tagline": "See how a customer uses your product while you reply: activity, errors hit and session recordings, from PostHog",
+    "description": "When you reply to a customer, this agent looks them up in [PostHog](https://posthog.com) and shows how they use your product: recent activity, errors they hit and links to their session recordings. It never edits your draft. It also explains PostHog alert emails as they arrive and sends a five-bullet product pulse every Monday. Requires the PostHog connector.",
+    "entrypoints": [
+      "go"
+    ],
+    "supportEmail": "support@posthog.com",
+    "termsOfServiceUrl": "https://posthog.com/terms",
+    "privacyPolicyUrl": "https://posthog.com/privacy",
+    "icon": "listing/assets/icon.png",
+    "images": [
+      "listing/assets/hero-agent.png"
+    ]
+  }
+}

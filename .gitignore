@@ -1,0 +1,7 @@
+node_modules/
+dist/
+_upload_build/
+# API token written by `plugins register` / `plugins login` - never commit
+.coda.json
+.coda-credentials.json
+.DS_Store

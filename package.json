@@ -1,0 +1,32 @@
+{
+  "name": "posthog-superhuman",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PostHog connector and agent for Superhuman",
+  "homepage": "https://posthog.com/docs/integrations/superhuman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PostHog/superhuman-connector.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check:tools": "node scripts/check-tools.mjs",
+    "check:tools:live": "node scripts/check-tools.mjs --live",
+    "typecheck": "tsc --noEmit -p .",
+    "validate:connector": "cd connector && plugins validate pack.ts",
+    "validate:agent": "cd agent && plugins validate pack.ts --no-checkConnectors",
+    "validate": "npm run typecheck && npm run validate:connector && npm run validate:agent",
+    "build": "cd connector && plugins build pack.ts --outputDir ../dist/connector && cd ../agent && plugins build pack.ts --outputDir ../dist/agent",
+    "upload:connector": "cd connector && plugins upload pack.ts",
+    "upload:agent": "node scripts/sync-connector-id.mjs && cd agent && plugins upload pack.ts",
+    "listing:connector": "node scripts/apply-listing.mjs connector",
+    "listing:agent": "node scripts/apply-listing.mjs agent"
+  },
+  "devDependencies": {
+    "@superhuman/plugins-sdk": "^1.22.0",
+    "typescript": "^7.0.2"
+  }
+}
